@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BinarioVerso</title>
+  <link rel="icon" type="image/png" href="/Logo.png" />
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+</head>
+<body>
+  <div class="background-decoration decoration-top"></div>
+  <div class="background-decoration decoration-bottom"></div>
+
+  <header>
+    <div class="container">
+      <div class="header-content">
+        <div class="logo-container">
+          <span class="material-symbols-outlined logo-icon">compare_arrows</span>
+          <h1 class="logo-text">Binário<span class="logo-highlight">Verso</span></h1>
+        </div>
+        <nav></nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="content-wrapper">
+      <div class="text-center">
+        <h2 class="title">Binário &lt;&gt; Decimal</h2>
+        <p class="subtitle">Converta e entenda sistemas numéricos de forma simples.</p>
+      </div>
+
+      <div class="card">
+        <!-- Mode Toggle -->
+        <div class="mode-toggle">
+          <button id="binToDecBtn" class="mode-btn mode-active">Binário → Decimal</button>
+          <button id="decToBinBtn" class="mode-btn mode-inactive">Decimal → Binário</button>
+        </div>
+
+        <!-- Input Section -->
+        <div class="input-group">
+          <label for="inputValue" class="label">Valor de entrada</label>
+          <input 
+            id="inputValue" 
+            type="text" 
+            class="input-field" 
+            placeholder="Digite um número binário (ex: 1011)"
+          >
+          <div id="errorMessage" class="error-message"></div>
+        </div>
+
+        <div class="arrow-container">
+          <div class="arrow-wrapper">
+            <span class="material-symbols-outlined arrow-icon">arrow_downward</span>
+          </div>
+        </div>
+
+        <!-- Result Section -->
+        <div class="input-group result-group">
+          <label for="resultValue" class="label">Resultado</label>
+          <input 
+            id="resultValue" 
+            type="text" 
+            class="input-field" 
+            placeholder="O resultado aparecerá aqui..." 
+            readonly
+          >
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="actions">
+          <button id="convertBtn" class="btn convert-btn" disabled>
+            <span class="material-symbols-outlined">autorenew</span>
+            Converter
+          </button>
+          <button id="explainBtn" class="btn explain-btn" disabled>
+            <span class="material-symbols-outlined">smart_toy</span>
+            Explicar passo a passo
+          </button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Explanation Modal -->
+  <div id="explanationModal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 class="modal-title">Explicação Detalhada</h3>
+        <button id="closeModalBtn" class="close-btn">&times;</button>
+      </div>
+      <div id="modalBody" class="modal-body">
+        <!-- Explanation content will be inserted here -->
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <!-- Footer content can be added here -->
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
